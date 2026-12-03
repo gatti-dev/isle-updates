@@ -1,0 +1,16 @@
+{
+  "version": "0.6.0",
+  "sha256": "2d811b09e3e005488b6caf396df3af2ca725a97b90d38e448e8ce915ab4a2a43",
+  "notes": "Musik: Songs in der Island zum Weiterklicken, Spotify-App direkt steuern, Amazon Music",
+  "date": "2026-12-03T15:42:12.785Z",
+  "parts": [
+    {
+      "file": "Isle-Setup-0.6.0.exe.part00",
+      "size": 94371840
+    },
+    {
+      "file": "Isle-Setup-0.6.0.exe.part01",
+      "size": 23814087
+    }
+  ]
+}
